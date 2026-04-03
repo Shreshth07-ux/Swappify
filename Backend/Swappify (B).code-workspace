@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../cpp_lectures"
+		},
+		{
+			"path": "../DSA Codes"
+		},
+		{
+			"path": "../HTML"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "HTML"
+	}
+}

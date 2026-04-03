@@ -1,0 +1,4 @@
+### Get Match Suggestions Feed
+GET http://localhost:5000/api/matches/suggestions
+Content-Type: application/json
+user-id: my_mock_user_id_123
